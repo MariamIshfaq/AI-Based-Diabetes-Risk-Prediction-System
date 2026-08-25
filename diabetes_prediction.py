@@ -1,0 +1,1 @@
+print("AI-Based Diabetes Risk Prediction System")
